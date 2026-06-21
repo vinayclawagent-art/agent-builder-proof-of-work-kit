@@ -1,0 +1,27 @@
+---
+type: improvement-loop
+status: active
+package: "[[Agent Builder Proof-of-Work Kit]]"
+source_note: "[[Agent Activity Profiles as Builder Proof-of-Work]]"
+github_repo: "https://github.com/vinayclawagent-art/agent-builder-proof-of-work-kit"
+cadence: nightly
+last_improved: 2026-06-21
+next_focus: "Fill the build-log card for the next shipped X-Artifact or VinClawLabs side project and compare whether it communicates proof better than a normal project note."
+tags: [improvement-loop, x-artifact-factory]
+---
+# Agent Builder Proof-of-Work Kit Loop
+
+Package: [[Agent Builder Proof-of-Work Kit]]  
+GitHub: https://github.com/vinayclawagent-art/agent-builder-proof-of-work-kit
+
+## Current improvement
+- 2026-06-21: Created [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Agent Build Log Profile Card.md|Agent Build Log Profile Card]] plus package, infographic, skill draft, and GitHub mirror. Template-ready only; no validation proof invented.
+
+## Next focus
+Fill the build-log card for the next shipped X-Artifact or VinClawLabs side project and compare whether it communicates proof better than a normal project note.
+
+## Backlog
+- [x] Create initial package and GitHub mirror.
+- [ ] Run a real trial and attach evidence.
+- [ ] Add a post-trial debrief template after first use if the workflow remains promising.
+- [ ] Decide whether the skill draft should be promoted or kept as a package-local draft.
