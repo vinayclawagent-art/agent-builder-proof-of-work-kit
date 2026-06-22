@@ -4,7 +4,8 @@ Visible X-Artifact Factory kit generated from [[Agent Activity Profiles as Build
 
 - Source X: https://x.com/OpenAIDevs/status/2062674774644687268
 - GitHub: https://github.com/vinayclawagent-art/agent-builder-proof-of-work-kit
-- Status: template-ready post-trial debrief gate added; evidence pending
+- Status: template-ready promotion decision gate added; evidence pending
+- Next focus: fill the profile card, debrief, and evidence index on the next real shipped artifact, then complete the Build Log Promotion Decision Card before claims change.
 
 ## What this repo contains
 
@@ -15,6 +16,8 @@ Visible X-Artifact Factory kit generated from [[Agent Activity Profiles as Build
 - improvement-loop/ — recurring improvement tracker.
 
 ## Latest artifacts
+- prototype/Build Log Promotion Decision Card.md
+- prototype/Build Log Trial Evidence Index.md
 - prototype/Post-Trial Build Log Debrief Template.md
 - prototype/Agent Build Log Profile Card.md
 - prototype/README.md
@@ -23,5 +26,4 @@ Visible X-Artifact Factory kit generated from [[Agent Activity Profiles as Build
 Open the prototype markdown/HTML files, fill them during a real workflow, and only promote claims after evidence is attached.
 
 ## Latest improvement
-2026-06-22: Added Post-Trial Build Log Debrief Template so the first real profile-card trial produces evidence-backed README, repo, prototype, and skill patch decisions.
-- 2026-06-22: Added Build Log Trial Evidence Index; status remains template-ready/evidence-pending.
+2026-06-22: Added Build Log Promotion Decision Card so the first real profile-card trial must choose promote / pilot-only / iterate / hold before README, repo, prototype, or skill claims change. Evidence remains pending.
