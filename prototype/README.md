@@ -19,3 +19,5 @@ Open `Agent Build Log Profile Card.md` and fill it during a real workflow. Keep 
 - Complete the post-trial debrief immediately after the first real profile-card use.
 - Add a worked example only after proof exists.
 - Patch the skill draft only from evidence.
+## Trial evidence index
+- [[Build Log Trial Evidence Index]] — after the next real trial, map each proof link to safe package/prototype/skill wording before patching public claims. Template-ready; evidence pending.

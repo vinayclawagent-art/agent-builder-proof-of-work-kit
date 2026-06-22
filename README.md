@@ -24,3 +24,4 @@ Open the prototype markdown/HTML files, fill them during a real workflow, and on
 
 ## Latest improvement
 2026-06-22: Added Post-Trial Build Log Debrief Template so the first real profile-card trial produces evidence-backed README, repo, prototype, and skill patch decisions.
+- 2026-06-22: Added Build Log Trial Evidence Index; status remains template-ready/evidence-pending.

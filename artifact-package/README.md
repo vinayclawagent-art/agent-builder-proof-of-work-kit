@@ -7,7 +7,7 @@ github_repo: "https://github.com/vinayclawagent-art/agent-builder-proof-of-work-
 score: 8
 artifact_tracks: [prototype, infographic, skill]
 improvement_cadence: nightly
-last_improved: 2026-06-21
+last_improved: 2026-06-22
 tags: [artifact-package, builder-profiles, proof-of-work, coding-agents]
 ---
 # Artifact Package: Agent Builder Proof-of-Work Kit
@@ -21,6 +21,7 @@ Codex/Cursor-style activity profiles point toward a new reputation layer: verifi
 8/10 — strong artifact potential because the note is repeatable, agent/product relevant, visually explainable, and can become a reusable workflow after real trials.
 
 ## Generated artifacts
+- Trial evidence index: [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Build Log Trial Evidence Index.md|Build Log Trial Evidence Index]]
 - Post-trial debrief template: [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Post-Trial Build Log Debrief Template.md|Post-Trial Build Log Debrief Template]]
 - Prototype: [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Agent Build Log Profile Card.md|Agent Build Log Profile Card]]
 - Prototype README: [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/README.md]]
@@ -48,6 +49,7 @@ Draft skill `agent-builder-proof-of-work` is not promoted yet; it needs one real
 https://github.com/vinayclawagent-art/agent-builder-proof-of-work-kit
 
 ## Change log
+- 2026-06-22: Added [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Build Log Trial Evidence Index.md|Build Log Trial Evidence Index]] to route future trial proof into safe README/prototype/skill patch decisions without claiming validation early.
 - 2026-06-22: Added [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Post-Trial Build Log Debrief Template.md|Post-Trial Build Log Debrief Template]] to turn the first real build-log card trial into evidence-backed README/prototype/skill patch decisions.
 - 2026-06-21: Created artifact package, prototype, infographic, skill draft, improvement loop, and GitHub repo mirror. Artifacts are template-ready; no validation proof claimed.
 
