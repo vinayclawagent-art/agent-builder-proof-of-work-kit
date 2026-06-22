@@ -9,9 +9,13 @@ A fillable profile-card template for run summary, shipped artifact, repo/demo li
 Open `Agent Build Log Profile Card.md` and fill it during a real workflow. Keep claims evidence-pending until proof links are attached.
 
 ## Latest improvement
-2026-06-21: Initial trial artifact created with an explicit decision gate.
+2026-06-22: Added [[Post-Trial Build Log Debrief Template]] so the first real build-log card trial has an evidence-to-patch gate before any README, repo, or skill claims are strengthened.
+
+## Post-trial debrief
+- [[Post-Trial Build Log Debrief Template]] — fill this after using the profile card on a real shipped artifact. It compares proof value against a normal project note and queues only evidence-backed wording changes.
 
 ## Next iteration ideas
 - Fill it on one real VinClawLabs task.
+- Complete the post-trial debrief immediately after the first real profile-card use.
 - Add a worked example only after proof exists.
 - Patch the skill draft only from evidence.

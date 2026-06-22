@@ -21,6 +21,7 @@ Codex/Cursor-style activity profiles point toward a new reputation layer: verifi
 8/10 — strong artifact potential because the note is repeatable, agent/product relevant, visually explainable, and can become a reusable workflow after real trials.
 
 ## Generated artifacts
+- Post-trial debrief template: [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Post-Trial Build Log Debrief Template.md|Post-Trial Build Log Debrief Template]]
 - Prototype: [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Agent Build Log Profile Card.md|Agent Build Log Profile Card]]
 - Prototype README: [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/README.md]]
 - Infographic: [[Artifacts/Infographics/Agent Builder Proof-of-Work Kit/Agent Profile Proof Loop.md]]
@@ -38,6 +39,7 @@ Draft skill `agent-builder-proof-of-work` is not promoted yet; it needs one real
 
 ## Improvement backlog
 - [x] Create package, prototype, infographic, skill draft, loop, and GitHub mirror.
+- [x] Add a post-trial debrief template so the first real build-log card trial produces evidence-backed patch decisions.
 - [ ] Run one real VinClawLabs or side-income workflow through the prototype.
 - [ ] Attach evidence and decide promote / pilot-only / iterate / hold.
 - [ ] Promote the skill only if the workflow repeats without heavy source-specific assumptions.
@@ -46,6 +48,7 @@ Draft skill `agent-builder-proof-of-work` is not promoted yet; it needs one real
 https://github.com/vinayclawagent-art/agent-builder-proof-of-work-kit
 
 ## Change log
+- 2026-06-22: Added [[Artifacts/Prototypes/Agent Builder Proof-of-Work Kit/Post-Trial Build Log Debrief Template.md|Post-Trial Build Log Debrief Template]] to turn the first real build-log card trial into evidence-backed README/prototype/skill patch decisions.
 - 2026-06-21: Created artifact package, prototype, infographic, skill draft, improvement loop, and GitHub repo mirror. Artifacts are template-ready; no validation proof claimed.
 
 ## Original source
